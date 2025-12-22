@@ -1,3 +1,10 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+
+
+
+
+
 /* 
     
 <div id="parent">
@@ -13,8 +20,8 @@ const parent = React.createElement(
   "div",
   { id: "parent" },[
   React.createElement("div", { id: "child1" }, [
-    React.createElement("h1", {}, "It is  heading1"),
-    React.createElement("h2", {}, "It is  h2 tag1"),
+    React.createElement("h1", {}, "this is react "),
+    React.createElement("h2", {}, "Itkkkkkkkkkkkkkkkkkkkkkkkkkkkk"),
   ]),
   React.createElement("div", { id: "child2" }, [
     React.createElement("h1", {}, "It is  heading2"),

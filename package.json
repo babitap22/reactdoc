@@ -1,0 +1,19 @@
+{
+  "name": "reactdioc",
+  "version": "1.0.0",
+  "scripts": {},
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "browserslist":[
+    "last 2 Chrome version"
+
+  ]
+}
