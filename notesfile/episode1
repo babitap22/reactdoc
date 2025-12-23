@@ -13,8 +13,8 @@ const parent = React.createElement(
   "div",
   { id: "parent" },[
   React.createElement("div", { id: "child1" }, [
-    React.createElement("h1", {}, "It is  heading1"),
-    React.createElement("h2", {}, "It is  h2 tag1"),
+    React.createElement("h1", {}, "this is react "),
+    React.createElement("h2", {}, "Itkkkkkkkkkkkkkkkkkkkkkkkkkkkk"),
   ]),
   React.createElement("div", { id: "child2" }, [
     React.createElement("h1", {}, "It is  heading2"),
@@ -47,9 +47,3 @@ root.render(parent);
 // coverted into a heading tag and put it up on the DOM.
 
 // createElement when it is rendering in the DOM its converts itself  from the object  into the HTML. puts it up into the DOM.
-
-
-
-
-
-// 

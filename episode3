@@ -1,0 +1,188 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+
+// it to create a React Element using the core React
+// const parent = React.createElement(
+//   "h1",
+//   { id: "parent" },
+//   "this is react course"
+// );
+
+// console.log(parent);
+
+const Title = () => <h1 className="head">Namaste React</h1>;
+
+// const data= AudioParam.getData();
+// suppose this is a melesious api.  and this melesious api send some attacker do code executed. if a attacker want to do some js code in your browser. this is known as cross-site scripting(XSS) Attack.
+// so the attacker can send this data. because it's a javascript it will be like cookies, session storage, local storage. the attacker can do attack for you. but jsx is so amazing that takes care of this thing.
+// JSX takes care of this injection escape it. how it escape it? [read more]
+
+//jsx not  randomly pass the data. it basicaly kind of sanitizing the data.
+
+// A cross-site scripting (XSS) attack is a security vulnerability where an attacker injects malicious client-side scripts (usually JavaScript) into a legitimate and
+// trusted website, which are then executed in the victim's browser. This allows the attacker to compromise the user's interaction with the application, potentially
+// leading to data theft, account compromise, or other malicious activities.
+
+// it is to create a React element usein JSX
+// JSX
+const HeadingComponent = () => (
+  <div className="container">
+    {/*1) <Title />
+    2)<Title></Title>  this both are the same. we can write any of this time */}
+    
+    
+    {Title()} 
+    {/* i can call the function also */}
+    <Title />
+    <Title></Title>
+
+    {/* {data} */}
+
+    {/* <parent /> */}
+    {/* babel all transpiling the code
+    //- compomnent into a component like this is called component composition
+    - its like composing two component to into another
+    
+    */}
+    <h1 className="parent">Namaste React using JSX</h1>
+  </div>
+);
+// console.log(HeadingComponent);
+//  when this piece of code executed. this piece of code become a React Element.
+// in both console.log the both of same. no difference
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+// If I want to render my functional component inside it
+root.render(<HeadingComponent />);
+// renndering react Element like this root.render(parent). and render a functional component root.render(<jsxHeading/>). this is how Babel undarstand.
+
+// root.render(parent);
+
+
+
+
+//  "scripts": {
+//     "start":"parcel index.html",
+//     "test":"jest"
+//   },
+
+// this is a  industry stundry. use  
+// -npm run start or npm start
+// -npm run build
+
+
+
+// React Element =>React Element=>Js Object[when we render this on to the DOM than its become an html element ]
+// const parent = React.createElement(
+//     React.createElement("h1", {}, "this is react "),
+// );
+
+// const root = ReactDOM.createRoot(document.getElementById("root"));
+// root.render(parent);
+// its a createElement its a react element. 
+// what ever will happen in the react it happen in the root
+// ReactDOM use because we are dealing with the browser with the seperate package.
+
+
+
+// const parent = React.createElement(
+//   "h1",
+//   { id: "parent" },
+//   "this is react course"
+// );
+// const root = ReactDOM.createRoot(document.getElementById("root"));
+// root.render(parent);
+
+// when react was build this is core of react. this is how the we create react element. but soon react developer realized that if we are going to create h1 
+// tag, spans like this. this is not a good way to create browser frindly also issue in nested loops.
+// to help all the helper community facebook developer  create JSX. 
+// JSX is not a part of React. React is Different and JSX is Different.  we can write React without JSX also.
+// JSX makes developer job easy
+
+
+
+// We fill in JSX, HTML IN JS BUT NOT. 
+// const jsxHeading = <h1>Namaste React using JSX</h1>.[its a JSX code]
+// JSX is a HTML like syntax it look like HTML or XML. not  HTML.
+
+// JSX is a Syntax and React Element is a Object.
+
+
+// we write code for mechine or human?
+// for both. but first for human then for mechine. because the code you are writing it will be read for lot of developer.
+// if i have to code for machine, I will definitely code in binary. machine undarstand only binary code. we are writing it in react for developer undarstand.
+
+
+
+
+// js engine never can read JSX. because it only know ES6 or ECMA Script. to run JSX in browser it tell that, syntax Error. JSX is not a pure valid javascript.
+// when we write the JSX code before it going to the Js Engine, Parcel transpile the JSX code into the js code.  only parcel cant do the compilation. its like a manager.
+// it gives responsibility for the transpilation/compilation to Babel. Babel is a normal js package. Babel not develop by Facebook
+
+// bihand the sence JSX code  transpiled to react.createElement
+// JSX(Babel changes)  =>  React Element => React Element =>  Js Object[when we render this on to the DOM than its become an html element ]
+// In JSX  if we want to give we have to give className in camel cases. 
+
+// If Ihave to write multiple jsx. we should wrap it in ().
+
+
+
+// React Component
+// Every thing in React is Component
+// two types of component 
+// a)class component- js classes
+// b) Functional component - js function
+
+
+// const HeadingComponent =() => {
+//     return <h1> React Functional Component </h1>
+// }
+
+//  A Ract Functional component is a function that returns piece of js code. A javascript Function which Return React Element.
+  
+
+// short way functional component 
+
+// const fn = () =>{
+//     return true;
+// }
+
+// const fn2 = () => true;
+
+// fn and fn2 are same function. when we create multiple function with  {}.
+// JSX can be nested also.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// documentation
+// -Babel
+// -jsx attribute
+// -gross sight cookies(attta)
