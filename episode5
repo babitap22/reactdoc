@@ -1,0 +1,56 @@
+<!-- never ever keep any hard coded string into your component file. It
+will be on util/ config/commom/constants. It will be in smalls latter because it is  not a component.
+
+there are two type of exports 
+one. default export 
+two. named export (in a single file you have to export multiple thngs )
+when i will import the named export I have to use {}.  -->
+
+
+<!-- useState -->
+<!-- import from react. i have to import as name import. -->
+
+<!-- const [restaurants] = useState(); 
+this is a state variable
+  -->
+  <!-- 
+  let restaurants = []
+  
+  this is a normal variable
+   -->
+
+
+<!-- whenever a state variable update. react rerender the component -->
+<!-- react is only good at DOM manupulation -->
+
+<!-- reconciliation algorithm(react fiber)-->
+
+<!-- virtual DOM is the object form. when ever any change in any state variable. react will find out the virtual DOM and rerender and update -->
+
+
+<!-- react can efficiently find out the difference btn virtual DOM and update the UI -->
+
+
+  <!-- 
+  react
+const [restaurants, setRestaurants] = useState(resList); 
+  
+
+  in JS
+const arr =useState(resList);
+const restaurants = arr[0];
+const setRestaurants= arr[1]
+
+
+
+
+  -->
+
+
+
+
+<!-- 
+react fiber 
+reconcilation
+incremental rendering
+-->

@@ -1,3 +1,40 @@
-#parent {
-    color: rgb(226, 59, 59);
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.Logo-Container img{
+    width: 50px;
+}
+
+.nav-item {
+display: flex;
+}
+
+.nav-item li {
+    padding: 30px;
+    list-style-type: none;
+}
+
+.resCard {
+    width: 200px;
+}
+
+.resLogo {
+     width: 100%;
+}
+.res-all-card{
+display: flex;
+flex-wrap: wrap;
+margin: 10px;
+padding: 5px;
+gap: 5px;
+}
+
+.filter-btn{
+    margin: 10px;
+    padding: 5px;
+    cursor: pointer;
 }
