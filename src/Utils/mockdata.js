@@ -1,4 +1,4 @@
- const resList = [
+const resList = [
   {
     type: "restaurant",
     data: {
@@ -12,8 +12,38 @@
       maxDeliveryTime: "30",
       address: "MG Road, Bangalore",
       avgRating: "4.1",
+      menuList: [
+        {
+          id: "1-1",
+          category: "nonveg",
+          name: "Chicken Zinger Burger",
+          description: "Crispy fried chicken patty with fresh lettuce and mayo",
+          photo: "zinger123",
+          price: 199,
+          rating: 4.3,
+        },
+        {
+          id: "1-2",
+          category: "combo",
+          name: "Bucket Meal Combo",
+          description: "6 pcs fried chicken with fries and drinks",
+          photo: "bucket456",
+          price: 599,
+          rating: 4.5,
+        },
+        {
+          id: "1-3",
+          category: "veg",
+          name: "Veg Rice Bowl",
+          description: "Spiced rice with veggies and signature sauce",
+          photo: "rice789",
+          price: 149,
+          rating: 4.0,
+        },
+      ],
     },
   },
+
   {
     type: "restaurant",
     data: {
@@ -27,8 +57,38 @@
       maxDeliveryTime: "35",
       address: "Sector 18, Noida",
       avgRating: "4.0",
+      menuList: [
+        {
+          id: "2-1",
+          category: "veg",
+          name: "Margherita Pizza",
+          description: "Classic cheese pizza with rich tomato sauce",
+          photo: "margherita123",
+          price: 249,
+          rating: 4.2,
+        },
+        {
+          id: "2-2",
+          category: "nonveg",
+          name: "Pepper Barbecue Chicken Pizza",
+          description: "Loaded with chicken chunks and BBQ sauce",
+          photo: "bbqchicken456",
+          price: 349,
+          rating: 4.4,
+        },
+        {
+          id: "2-3",
+          category: "combo",
+          name: "Pizza + Garlic Bread Combo",
+          description: "Medium pizza with cheesy garlic bread",
+          photo: "combo789",
+          price: 499,
+          rating: 4.3,
+        },
+      ],
     },
   },
+
   {
     type: "restaurant",
     data: {
@@ -42,8 +102,38 @@
       maxDeliveryTime: "25",
       address: "Connaught Place, Delhi",
       avgRating: "4.2",
+      menuList: [
+        {
+          id: "3-1",
+          category: "veg",
+          name: "McAloo Tikki Burger",
+          description: "Spiced potato patty with tangy sauce",
+          photo: "alootikki123",
+          price: 99,
+          rating: 4.1,
+        },
+        {
+          id: "3-2",
+          category: "nonveg",
+          name: "Chicken McGrill",
+          description: "Grilled chicken patty with smoky sauce",
+          photo: "mcgrill456",
+          price: 179,
+          rating: 4.3,
+        },
+        {
+          id: "3-3",
+          category: "combo",
+          name: "Burger + Fries + Coke Combo",
+          description: "Burger meal with fries and soft drink",
+          photo: "meal789",
+          price: 249,
+          rating: 4.4,
+        },
+      ],
     },
   },
+
   {
     type: "restaurant",
     data: {
@@ -57,8 +147,38 @@
       maxDeliveryTime: "30",
       address: "Cyber Hub, Gurgaon",
       avgRating: "4.0",
+      menuList: [
+        {
+          id: "4-1",
+          category: "veg",
+          name: "Veg Whopper",
+          description: "Flame-grilled veg patty with fresh veggies",
+          photo: "vegwhopper123",
+          price: 189,
+          rating: 4.2,
+        },
+        {
+          id: "4-2",
+          category: "nonveg",
+          name: "Chicken Whopper",
+          description: "Juicy grilled chicken patty with sauces",
+          photo: "chickenwhopper456",
+          price: 229,
+          rating: 4.4,
+        },
+        {
+          id: "4-3",
+          category: "combo",
+          name: "Whopper Meal Combo",
+          description: "Burger with fries and soft drink",
+          photo: "whoppercombo789",
+          price: 299,
+          rating: 4.3,
+        },
+      ],
     },
   },
+
   {
     type: "restaurant",
     data: {
@@ -72,8 +192,38 @@
       maxDeliveryTime: "25",
       address: "Indiranagar, Bangalore",
       avgRating: "3.9",
+      menuList: [
+        {
+          id: "5-1",
+          category: "veg",
+          name: "Veggie Delight Sub",
+          description: "Fresh veggies with sauces in whole wheat bread",
+          photo: "veggiedelight123",
+          price: 159,
+          rating: 4.0,
+        },
+        {
+          id: "5-2",
+          category: "nonveg",
+          name: "Chicken Teriyaki Sub",
+          description: "Grilled chicken with sweet teriyaki sauce",
+          photo: "teriyaki456",
+          price: 199,
+          rating: 4.3,
+        },
+        {
+          id: "5-3",
+          category: "combo",
+          name: "Sub + Cookie + Drink Combo",
+          description: "Sub sandwich with cookie and soft drink",
+          photo: "subcombo789",
+          price: 249,
+          rating: 4.2,
+        },
+      ],
     },
   },
+
   {
     type: "restaurant",
     data: {
@@ -87,8 +237,38 @@
       maxDeliveryTime: "40",
       address: "Chandni Chowk, Delhi",
       avgRating: "3.3",
+      menuList: [
+        {
+          id: "6-1",
+          category: "veg",
+          name: "Chole Bhature",
+          description: "Spicy chickpeas with fluffy bhature",
+          photo: "chole123",
+          price: 179,
+          rating: 4.1,
+        },
+        {
+          id: "6-2",
+          category: "veg",
+          name: "Raj Kachori",
+          description: "Crispy kachori filled with curd and chutneys",
+          photo: "kachori456",
+          price: 129,
+          rating: 4.2,
+        },
+        {
+          id: "6-3",
+          category: "combo",
+          name: "North Indian Thali",
+          description: "Dal, sabzi, roti, rice, and dessert",
+          photo: "thali789",
+          price: 299,
+          rating: 4.3,
+        },
+      ],
     },
   },
+
   {
     type: "restaurant",
     data: {
@@ -102,8 +282,38 @@
       maxDeliveryTime: "35",
       address: "Rajouri Garden, Delhi",
       avgRating: "4.1",
+      menuList: [
+        {
+          id: "7-1",
+          category: "veg",
+          name: "Paneer Butter Masala",
+          description: "Creamy tomato gravy with cottage cheese",
+          photo: "paneer123",
+          price: 229,
+          rating: 4.3,
+        },
+        {
+          id: "7-2",
+          category: "veg",
+          name: "Dahi Bhalla",
+          description: "Soft lentil dumplings in sweet curd",
+          photo: "dahibhalla456",
+          price: 119,
+          rating: 4.1,
+        },
+        {
+          id: "7-3",
+          category: "combo",
+          name: "Mini Thali Combo",
+          description: "Dal, sabzi, roti, rice, and sweet",
+          photo: "minithali789",
+          price: 279,
+          rating: 4.2,
+        },
+      ],
     },
   },
+
   {
     type: "restaurant",
     data: {
@@ -117,8 +327,38 @@
       maxDeliveryTime: "40",
       address: "Salt Lake, Kolkata",
       avgRating: "3.8",
+      menuList: [
+        {
+          id: "8-1",
+          category: "veg",
+          name: "Veggie Supreme Pizza",
+          description: "Loaded with capsicum, olives, and onions",
+          photo: "veggiesupreme123",
+          price: 299,
+          rating: 4.1,
+        },
+        {
+          id: "8-2",
+          category: "nonveg",
+          name: "Chicken Sausage Pizza",
+          description: "Topped with chicken sausage and cheese",
+          photo: "sausages456",
+          price: 349,
+          rating: 4.2,
+        },
+        {
+          id: "8-3",
+          category: "combo",
+          name: "Pizza + Pepsi Combo",
+          description: "Medium pizza with soft drink",
+          photo: "pizzacombo789",
+          price: 399,
+          rating: 4.0,
+        },
+      ],
     },
   },
+
   {
     type: "restaurant",
     data: {
@@ -132,8 +372,38 @@
       maxDeliveryTime: "30",
       address: "Park Street, Kolkata",
       avgRating: "2.0",
+      menuList: [
+        {
+          id: "9-1",
+          category: "veg",
+          name: "Veg Steamed Momos",
+          description: "Soft dumplings stuffed with vegetables",
+          photo: "vegmomo123",
+          price: 99,
+          rating: 3.8,
+        },
+        {
+          id: "9-2",
+          category: "nonveg",
+          name: "Chicken Fried Momos",
+          description: "Crispy fried momos with spicy dip",
+          photo: "chickenmomo456",
+          price: 129,
+          rating: 4.0,
+        },
+        {
+          id: "9-3",
+          category: "combo",
+          name: "Momo Platter Combo",
+          description: "Assorted veg & chicken momos",
+          photo: "momoplatter789",
+          price: 199,
+          rating: 4.1,
+        },
+      ],
     },
   },
+
   {
     type: "restaurant",
     data: {
@@ -147,9 +417,37 @@
       maxDeliveryTime: "50",
       address: "Banjara Hills, Hyderabad",
       avgRating: "3.4",
+      menuList: [
+        {
+          id: "10-1",
+          category: "nonveg",
+          name: "Chicken Tikka",
+          description: "Smoky grilled chicken with spices",
+          photo: "tikka123",
+          price: 299,
+          rating: 4.3,
+        },
+        {
+          id: "10-2",
+          category: "veg",
+          name: "Paneer Malai Tikka",
+          description: "Creamy grilled cottage cheese cubes",
+          photo: "paneertikka456",
+          price: 259,
+          rating: 4.2,
+        },
+        {
+          id: "10-3",
+          category: "combo",
+          name: "BBQ Platter Combo",
+          description: "Mixed veg & nonveg starters platter",
+          photo: "bbqplatter789",
+          price: 499,
+          rating: 4.4,
+        },
+      ],
     },
   },
 ];
-
 
 export default resList;

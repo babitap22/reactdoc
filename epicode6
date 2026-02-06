@@ -1,1 +1,27 @@
-monolith vs microservices
+//monolith vs microservices
+
+//fetch the data is not from the javascript. it is form the browser. it is from js engine
+
+// CORS policy
+//our browser dont call api can one origine to another origin
+
+// conditional rendering
+// rendering  on  the bse of condition is known as conditional rendering
+
+// react hook are the only javascript function which is given to us by react.its a pre-build and come with superpower. it is a utility function to given to us
+
+// why we hve even need state variable? and can we use local variable instade of this
+
+
+// whenever we change local state variable react triggers a reconcilation cycle (re-renders the component).
+
+//virtual DOM is a object  representation of JSX or actual DOM
+// virtual DOM not making the UI Faster. The React Fiber the new reconciliation algorithm which finds out the difference btn 2 virtual DOM and update only the portion is required. thats why it is faster.
+
+
+//concept
+//1)optional chaining
+//2)spinning loader
+//3)Shimmer
+//4)diff algorithm
+// 5)

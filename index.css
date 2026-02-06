@@ -38,3 +38,14 @@ gap: 5px;
     padding: 5px;
     cursor: pointer;
 }
+
+.shimmer-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.shimmer-cart{
+    height: 400px;
+    width: 200px;
+    background-color: fofofo;
+}

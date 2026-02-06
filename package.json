@@ -2,9 +2,9 @@
   "name": "reactdioc",
   "version": "1.0.0",
   "scripts": {
-    "start":"parcel index.html",
-    "build" :"parcel build index.html",
-    "test":"jest"
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
   },
   "author": "",
   "license": "ISC",
@@ -14,10 +14,12 @@
   },
   "dependencies": {
     "react": "^19.2.3",
-    "react-dom": "^19.2.3"
+    "react-dom": "^19.2.3",
+    "react-router": "^6.30.3",
+    "react-router-dom": "^6.30.3",
+    "react-shimmer-effects": "^1.0.4"
   },
-  "browserslist":[
+  "browserslist": [
     "last 2 Chrome version"
-
   ]
 }

@@ -1,0 +1,49 @@
+//useeffect called 2 arguments. first is callback function and second is dependency array.
+
+import { useEffect } from "react";
+
+// when useeffect called?
+// basically called after everytime my component is render. the dependency array 
+//changes the behavior of its render. if i dont do dependency array, by the way its not mandetory, only the callback function is mandetory insight the useeffect.
+
+// when i call a useeffect without a dependency array, it will render everytime my component renders.
+// if the dependency arry is empty, so then useeffect is called on enetial render and just once not rerender.
+//  the default nature or behaviour of useeffect is to be called after each render. but if we put a depenedency array then it just called once
+
+
+
+//  what we have in the dependency array?
+
+// useEffect(() => {
+//     console.log("useeffect called")
+// }, [btnNamasteReact])
+
+//everytime my btn name react changes my useeffect is called.
+
+// there are 3 cases
+
+
+
+
+//useState
+// whenever use usestste never create usestate outside the component. it doesnot make any sence.
+// it has a purpose. it create local satae variable insite your functional component. try to call the usestate 
+//try  to locate all the usestate on the top, bcz js is a single threaded syschronous language. never create your usestate in if-else/for/condition  . it create inconsistency
+
+
+
+// we use children route
+
+
+// link tag used 
+// you can navigate your page without reloading the whole page. linke wrap the anchor tag
+
+
+// react application is a single page application. because the only one page is app page. without other are  like component. so everything in react is a component, its not reloading the component.
+
+
+// there are 2 type of routing in react application
+// 1. CCR (client side routing, components are already loaded in our app, when i load the app for the first time, it already has code for the particular page like home,about)
+// 2.SSR (server side routing, in this we called the network, fetch the data and display)
+
+
